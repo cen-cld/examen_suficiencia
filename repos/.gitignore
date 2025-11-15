@@ -1,0 +1,99 @@
+## -----------------------
+## .NET / Visual Studio
+## -----------------------
+
+# Compiled binaries
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.cache
+*.pdb
+
+# Build results
+*.dll
+*.exe
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Visual Studio settings
+.vs/
+
+# Local environment config
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+
+# For secrets and local config
+secrets.json
+
+# Publish profiles
+Properties/PublishProfiles/
+
+# Logs
+*.log
+logs/
+
+# EF Core
+Migrations/
+
+# Azure
+*.azurePubxml
+bin/**/publish/
+
+## -----------------------
+## VS Code
+## -----------------------
+
+.vscode/
+.history/
+*.code-workspace
+
+## -----------------------
+## OS-specific
+## -----------------------
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*.swp
+*.swo
+
+## -----------------------
+## Node (optional frontends)
+## -----------------------
+
+node_modules/
+npm-debug.log
+yarn-error.log
+
+## -----------------------
+## JetBrains Rider
+## -----------------------
+
+.idea/
+
+## -----------------------
+## Others
+## -----------------------
+
+*.temp
+*.tmp
+*.bak
+*.old
+*.orig
+*.nupkg
+*.snupkg
